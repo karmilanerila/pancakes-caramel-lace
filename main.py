@@ -7,7 +7,7 @@ ENTRY = "Mix 2 cups flour, 2 tsp baking powder, ½ tsp soda, 1½ cups buttermilk
 
 
 def main() -> None:
-    assert 1 <= len(ENTRY) <= 200, len(ENTRY)
+    assert 1 <= len(ENTRY) <= 200, len(ENTRY)  # one line, brief cap
     assert "\n" not in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
